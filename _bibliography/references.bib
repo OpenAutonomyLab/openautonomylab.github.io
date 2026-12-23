@@ -20,8 +20,13 @@
 @misc{junbinyuan_tro,
 	title	  	 = {SCOPE: Field-of-View-Aware Path Planning in Unknown 3D Environments via Safety-Volume Certification}
 }
-@misc{leeundermcswarm,
-	title	  	 = {MC-Swarm: Minimal-Communication Multi-Agent Trajectory Planning and Deadlock Resolution for Quadrotor Swarm}
+@article{lee2026mcswarm,
+	title	  	 = {MC-Swarm: Minimal-Communication Multi-Agent Trajectory Planning and Deadlock Resolution for Quadrotor Swarm},
+	author 		 = {Lee, Yunwoo and Park, Jungwon},
+	year 	     = {2026},
+	journal 	 = {IEEE Transactions on Cybernetics},
+	url 		 = {https://arxiv.org/abs/2505.08593},
+	abstract	 = {Reliable trajectory planning for large-scale quadrotor swarms requires coordination mechanisms that remain effective under limited or unreliable communication. This paper presents a distributed trajectory planning algorithm that allows communication only during the initial mission setup, where agents share their start and goal positions, and requires no further inter-agent communication during flight while guaranteeing collision avoidance and deadlock resolution. The proposed framework consists of two main modules: a coordination state updater and a trajectory optimizer. The coordination state updater is designed to ensure that agents operate based on the same coordination states, including waypoints, subgoals, and safety constraints, enabling collision avoidance and deadlock resolution without inter-agent communication. Based on these coordination states, the trajectory optimizer generates collision-free trajectories that remain safe under asynchronous trajectory updates by individual agents. Additionally, to reduce overall mission time, we introduce a faster coordination state update mechanism that leverages lightweight communication. We provide theoretical guarantees for both collision avoidance and deadlock resolution in a setup where the positions of other agents are observable, and validate the effectiveness of the proposed approach through extensive simulations in complex environments, including random forests and narrow-gap mazes, as well as real-world experiments.}
 }
 @article{lee2025qpchaser,
 	title	  	 = {QP Chaser: Polynomial Trajectory Generation for Autonomous Aerial Tracking},
